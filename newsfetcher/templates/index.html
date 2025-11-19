@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>NewsFetcher</title>
+</head>
+<body>
+  <h1>NewsFetcher Demo</h1>
+
+  <button id="sync">Sync posts</button>
+
+  <div>
+    Filter by userId:
+    <input id="userId" type="number" min="1" />
+
+    Limit:
+    <input id="limit" type="number" min="1" value="10" />
+
+    <button id="load">Load Posts</button>
+  </div>
+
+  <ul id="posts"></ul>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
